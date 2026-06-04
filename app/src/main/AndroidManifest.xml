@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_HEALTH" /> <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" /> <!-- Add this line inside your AndroidManifest.xml, before the <application> tag -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/fitness_logo"
+        android:label="@string/fitnesschallenge"
+        android:roundIcon="@drawable/fitness_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Fitnesschallenge"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".SubscriptionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainHubActivity"
+            android:exported="false" />
+        <activity
+            android:name=".InviteWarriorsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Warriors"
+            android:exported="false" />
+        <activity
+            android:name=".Choose_location"
+            android:exported="false" />
+        <activity
+            android:name=".Calories_detail"
+            android:exported="false" />
+        <activity
+            android:name=".email_verification"
+            android:exported="false" />
+        <activity
+            android:name=".Steps_detail"
+            android:exported="false" />
+
+        <service
+            android:name=".StepCounterService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="health" />
+
+        <activity
+            android:name=".View_screen"
+            android:exported="false" />
+        <activity
+            android:name=".My_activities"
+            android:exported="false" />
+        <activity
+            android:name=".Challenge_summary"
+            android:exported="false" />
+        <activity
+            android:name=".View_all_habits"
+            android:exported="false" />
+        <activity
+            android:name=".Challenge_details"
+            android:exported="false" />
+        <activity
+            android:name=".Virtual_race_goal"
+            android:exported="false" />
+        <activity
+            android:name=".Daily_habit_goal"
+            android:exported="false" />
+        <activity
+            android:name=".Challenge_duration"
+            android:exported="false" />
+        <activity
+            android:name=".Challenge_goal"
+            android:exported="false" />
+        <activity
+            android:name=".Challenge_mode"
+            android:exported="false" />
+        <activity
+            android:name=".Friend_profile"
+            android:exported="false" />
+        <activity
+            android:name=".Friends_list"
+            android:exported="false" />
+        <activity
+            android:name=".EditGoalsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Squats_start_challenge"
+            android:exported="false" />
+        <activity
+            android:name=".Pushup_start_challenge"
+            android:exported="false" />
+        <activity
+            android:name=".Steps_challenge_start"
+            android:exported="false" />
+        <activity
+            android:name=".Invite_friends"
+            android:exported="false" />
+        <activity
+            android:name=".reset_password"
+            android:exported="false" />
+        <activity
+            android:name=".forgot_password"
+            android:exported="false" />
+        <activity
+            android:name=".Pushup_challenge"
+            android:exported="false" />
+        <activity
+            android:name=".Manage_challenges"
+            android:exported="false" />
+        <activity
+            android:name=".User_management"
+            android:exported="false" />
+        <activity
+            android:name=".Steps_history"
+            android:exported="false" />
+        <activity
+            android:name=".Change_password"
+            android:exported="false" />
+        <activity
+            android:name=".Reset_password"
+            android:exported="false" />
+        <activity
+            android:name=".Account_deleted"
+            android:exported="false" />
+        <activity
+            android:name=".Delete_account"
+            android:exported="false" />
+        <activity
+            android:name=".Steps_challenge"
+            android:exported="false" />
+        <activity
+            android:name=".About"
+            android:exported="false" />
+        <activity
+            android:name=".Logout_confirmation"
+            android:exported="false" />
+        <activity
+            android:name=".Edit_profile"
+            android:exported="false" />
+        <activity
+            android:name=".Friend_request_sent"
+            android:exported="false" />
+        <activity
+            android:name=".Alltime_leaderboard"
+            android:exported="false" />
+        <activity
+            android:name=".Monthly_leaderboard"
+            android:exported="false" />
+        <activity
+            android:name=".LeaderboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".User_notifications"
+            android:exported="false" />
+        <activity
+            android:name=".User_profile"
+            android:exported="false" />
+        <activity
+            android:name=".Calories_burned"
+            android:exported="false" />
+        <activity
+            android:name=".Join_friends_challenge"
+            android:exported="false" />
+        <activity
+            android:name=".Available_challenges"
+            android:exported="false" />
+        <activity
+            android:name=".User_dashboard"
+            android:exported="false" />
+        <activity
+            android:name=".Login"
+            android:exported="false" />
+        <activity
+            android:name=".Challenge_created"
+            android:exported="false" />
+        <activity
+            android:name=".Create_challenge"
+            android:exported="false" />
+        <activity
+            android:name=".Admin_profile"
+            android:exported="false" />
+        <activity
+            android:name=".Admin_dashboard"
+            android:exported="false" />
+        <activity
+            android:name=".Admin_signup"
+            android:exported="false" />
+        <activity
+            android:name=".User_signup"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

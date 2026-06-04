@@ -1,0 +1,62 @@
+package com.simats.fitnesschallenge.adapter;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.ImageView;
+import android.widget.TextView;
+import androidx.annotation.NonNull;
+import androidx.recyclerview.widget.RecyclerView;
+import com.simats.fitnesschallenge.R;
+import com.simats.fitnesschallenge.model.Habit;
+import java.util.List;
+
+public class HabitAdapter extends RecyclerView.Adapter<HabitAdapter.ViewHolder> {
+
+    private List<Habit> habitList;
+    private OnHabitClickListener listener;
+
+    public interface OnHabitClickListener {
+        void onHabitClick(Habit habit);
+    }
+
+    public HabitAdapter(List<Habit> habitList, OnHabitClickListener listener) {
+        this.habitList = habitList;
+        this.listener = listener;
+    }
+
+    @NonNull
+    @Override
+    public ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
+        View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.item_habit, parent, false);
+        return new ViewHolder(view);
+    }
+
+    @Override
+    public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
+        Habit habit = habitList.get(position);
+        holder.bind(habit, listener);
+    }
+
+    @Override
+    public int getItemCount() {
+        return habitList.size();
+    }
+
+    public static class ViewHolder extends RecyclerView.ViewHolder {
+        ImageView habitImage;
+        TextView habitTitle;
+
+        public ViewHolder(@NonNull View itemView) {
+            super(itemView);
+            habitImage = itemView.findViewById(R.id.iv_habit_image);
+            habitTitle = itemView.findViewById(R.id.tv_habit_title);
+        }
+
+        public void bind(final Habit habit, final OnHabitClickListener listener) {
+            habitImage.setImageResource(habit.getImageResId());
+            habitTitle.setText(habit.getTitle());
+            itemView.setOnClickListener(v -> listener.onHabitClick(habit));
+        }
+    }
+}

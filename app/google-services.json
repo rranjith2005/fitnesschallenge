@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "876813215715",
+    "project_id": "fitchallenge-8bd1c",
+    "storage_bucket": "fitchallenge-8bd1c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876813215715:android:67a001b414faf34945e2d6",
+        "android_client_info": {
+          "package_name": "com.saveetha.fitnesschallenge"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "876813215715-au80cpaells1dkslkkoghdjj373baddm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.saveetha.fitnesschallenge",
+            "certificate_hash": "3267fb1d45939d5a265e07702049849b0f1517cb"
+          }
+        },
+        {
+          "client_id": "876813215715-qhplna50kkvf4eeqelvg8pq8srpha9cq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDluGc-NBToYY9mJqj-PxBw3qsseUYhZKg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "876813215715-qhplna50kkvf4eeqelvg8pq8srpha9cq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876813215715:android:648f39d820d4543645e2d6",
+        "android_client_info": {
+          "package_name": "com.simats.fitnesschallenge"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "876813215715-qhplna50kkvf4eeqelvg8pq8srpha9cq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDluGc-NBToYY9mJqj-PxBw3qsseUYhZKg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "876813215715-qhplna50kkvf4eeqelvg8pq8srpha9cq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

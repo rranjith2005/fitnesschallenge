@@ -1,0 +1,155 @@
+<resources>
+    <!-- Existing strings -->
+    <string name="fitnesschallenge">Fitness Challenge</string>
+    <string name="back">Back</string>
+    <string name="success_icon">Success Icon</string>
+    <string name="app_name">FitnessChallenge</string>
+
+    <string name="your_web_client_id">544940035572-fmm9o84rbtej818e39g5p60jucjjq957.apps.googleusercontent.com</string>
+    <!-- Toolbar -->
+    <string name="edit_profile">Edit Profile</string>
+    <string name="save">Save</string>
+    <string name="notifications">Notifications</string>
+    <string name="navigate_back">Navigate back</string>
+    <string name="mark_all_read">Mark all as read</string>
+
+    <!-- Time Sections -->
+    <string name="today">Today</string>
+    <string name="earlier">Earlier</string>
+    <string name="this_week">This Week</string>
+
+    <!-- Actions -->
+    <string name="accept">Accept</string>
+    <string name="decline">Decline</string>
+    <string name="accept_challenge">Accept Challenge</string>
+    <string name="view_details">View Details</string>
+    <string name="load_more_notifications">Load More Notifications</string>
+
+    <!-- Empty State -->
+    <string name="no_notifications">All caught up!</string>
+    <string name="no_notifications_subtitle">You don\'t have any new notifications.\nCheck back later for updates from friends and challenges.</string>
+
+    <!-- Notification Types -->
+    <string name="challenge_invitation">Challenge Invitation</string>
+    <string name="friend_request">Friend Request</string>
+    <string name="achievement_unlocked">Achievement Unlocked</string>
+    <string name="workout_reminder">Workout Reminder</string>
+    <string name="weekly_summary">Weekly Summary</string>
+    <string name="group_activity">Group Activity</string>
+    <!-- Profile Photo -->
+    <string name="change_photo">Change Photo</string>
+
+    <!-- Section Headers -->
+    <string name="personal_information">Personal Information</string>
+    <string name="fitness_details">Fitness Details</string>
+    <string name="privacy_settings">Privacy Settings</string>
+    <string name="account_actions">Account Actions</string>
+
+    <!-- Personal Information Fields -->
+    <string name="full_name">Full Name</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="phone_number">Phone Number</string>
+
+    <!-- Fitness Details Fields -->
+    <string name="height">Height</string>
+    <string name="weight">Weight</string>
+    <string name="age">Age</string>
+    <string name="fitness_level">Fitness Level</string>
+    <string name="weekly_goal">Weekly Goal</string>
+
+    <!-- Privacy Settings -->
+    <string name="profile_visibility">Profile Visibility</string>
+    <string name="profile_visibility_desc">Allow others to view your profile</string>
+    <string name="show_activity_status">Show Activity Status</string>
+    <string name="activity_status_desc">Let friends see when you\'re active</string>
+    <string name="allow_friend_requests">Allow Friend Requests</string>
+    <string name="friend_requests_desc">Receive friend requests from other users</string>
+    <string name="share_workout_stats">Share Workout Stats</string>
+    <string name="workout_stats_desc">Share your workout statistics with friends</string>
+
+    <!-- Account Actions -->
+    <string name="change_password">Change Password</string>
+    <string name="notification_settings">Notification Settings</string>
+    <string name="log_out">Log Out</string>
+    <string name="delete_account">Delete Account</string>
+
+    <!-- Fitness Level Options (for dropdown) -->
+    <string name="fitness_beginner">Beginner</string>
+    <string name="fitness_intermediate">Intermediate</string>
+    <string name="fitness_advanced">Advanced</string>
+    <string name="fitness_expert">Expert</string>
+
+    <!-- Validation Messages -->
+    <string name="error_required_field">This field is required</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_invalid_phone">Please enter a valid phone number</string>
+    <string name="error_username_taken">Username is already taken</string>
+    <string name="error_weak_password">Password must be at least 8 characters</string>
+
+    <!-- Success Messages -->
+    <string name="profile_updated_success">Profile updated successfully</string>
+    <string name="password_changed_success">Password changed successfully</string>
+
+    <!-- Confirmation Dialogs -->
+    <string name="confirm_logout_title">Log Out</string>
+    <string name="confirm_logout_message">Are you sure you want to log out?</string>
+    <string name="confirm_delete_title">Delete Account</string>
+    <string name="confirm_delete_message">This action cannot be undone. Are you sure you want to delete your account?</string>
+    <string name="confirm_yes">Yes</string>
+    <string name="confirm_no">No</string>
+    <string name="confirm_cancel">Cancel</string>
+
+    <!-- Photo Selection -->
+    <string name="photo_selection_title">Change Profile Photo</string>
+    <string name="photo_camera">Take Photo</string>
+    <string name="photo_gallery">Choose from Gallery</string>
+    <string name="photo_remove">Remove Photo</string>
+
+    <!-- Loading and Status -->
+    <string name="loading">Loading...</string>
+    <string name="saving">Saving changes...</string>
+    <string name="uploading_photo">Uploading photo...</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_profile_photo">Profile photo</string>
+    <string name="cd_camera_button">Change profile photo</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="cd_save_button">Save changes</string>
+
+    <!-- Hints and Placeholders -->
+    <string name="hint_enter_full_name">Enter your full name</string>
+    <string name="hint_enter_username">Choose a unique username</string>
+    <string name="hint_enter_email">Enter your email address</string>
+    <string name="hint_enter_phone">Enter your phone number</string>
+    <string name="hint_enter_height">e.g., 5\'8\" or 173 cm</string>
+    <string name="hint_enter_weight">e.g., 135 lbs or 61 kg</string>
+    <string name="hint_enter_age">Enter your age</string>
+    <string name="hint_weekly_goal">e.g., 3 workouts per week</string>
+
+    <!-- Unit Options -->
+    <string name="unit_feet_inches">ft\'in\"</string>
+    <string name="unit_centimeters">cm</string>
+    <string name="unit_pounds">lbs</string>
+    <string name="unit_kilograms">kg</string>
+    <string name="unit_years">years</string>
+
+    <!-- Network and Error Messages -->
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_server">Server error. Please try again later.</string>
+    <string name="error_timeout">Request timed out. Please try again.</string>
+    <string name="error_photo_upload">Failed to upload photo. Please try again.</string>
+    <string name="error_photo_size">Photo size too large. Please choose a smaller image.</string>
+
+    <!-- Menu and Actions -->
+    <string name="menu_help">Help</string>
+    <string name="menu_about">About</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share">Share</string>
+    <string-array name="distance_units">
+        <item>KM</item>
+        <item>Miles</item>
+        <item>Steps</item>
+    </string-array>
+</resources>
